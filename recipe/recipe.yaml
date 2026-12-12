@@ -1,8 +1,8 @@
 schema_version: 1
 
 context:
-  name: 
-  version: "2.0.0"
+  name:
+  version: "2.1.0"
 
 package:
   name: jupyterhub-idle-culler
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/j/jupyterhub-idle-culler/jupyterhub_idle_culler-${{ version }}.tar.gz
-  sha256: a377454a115eb04da9beec5f8e9b20023f94f0259c12f1a590c44122d4bebd0b
+  sha256: 9f841cac5cb98242e645244cff5ce938f3d79eacd0a38391975c24b970b625d0
 
 build:
   number: 0
